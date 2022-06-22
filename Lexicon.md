@@ -1,3 +1,7 @@
+Over time I collected a list of words which I keep checking from time to time to ensure consistency overall when it's about translating (or explicitly not) certain words.
+
+Please don't hesitate to add some more if you find similar words :)
+
 # General
 - Swarm
 - Campaign
