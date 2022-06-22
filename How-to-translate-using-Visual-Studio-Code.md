@@ -13,7 +13,7 @@ Ctrl+Shift+L - Selects the found regex
 F1 -> Enter - Translates (regex) selected text
 
 ## Useful examples
-### GET GERMAN LINES
+GET GERMAN LINES  
 `(?<=german": ).*$` - finds with lookbehind 'german": ' then any character (.) in any repetition (*) then: end of line  
 `(?<= )"(.*?)"(?=,)` - match any "string" which is predecessed by a space and has an , ahead  
 `(?<=german": )(?<= )"(.*?)"(?=,)` - same with german only in its key  
@@ -22,13 +22,13 @@ F1 -> Enter - Translates (regex) selected text
 `(?<=".*")\S(.*?)(?=")` - lookbehind for a key in a string, filter out \S (non-witespace chars), lookahead > find end of value  
 `(?<!".*english.*")(?<=".*")\S(.*?)(?=")` - filter out lines with the english helper strings
 
-### REMOVE ENGLISH LINES
+REMOVE ENGLISH LINES  
 `\s*(?="\[english)(.*?)\n\s*` - replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
-### REMOVE COMMENT LINES
+REMOVE COMMENT LINES  
 `// .*\n` - replace with nothing
 
-### REMOVE EMPTY LINES
+REMOVE EMPTY LINES  
 `\n\n` - replace with - `\n`
 
 ### MARK KEYS ONLY (for comparisions)
