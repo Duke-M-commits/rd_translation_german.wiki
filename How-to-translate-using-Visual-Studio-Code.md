@@ -26,7 +26,7 @@ F1 -> Enter - Translates (regex) selected text
 `\s*(?="\[english)(.*?)\n\s*` - replace with - `\n` (the \s* in the end removes all whitespace chars until hitting the next key)
 
 ### REMOVE COMMENT LINES
-`// .*\n` - replace with noting
+`// .*\n` - replace with nothing
 
 ### REMOVE EMPTY LINES
 `\n\n` - replace with - `\n`
