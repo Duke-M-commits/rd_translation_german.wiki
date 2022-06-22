@@ -12,3 +12,8 @@
 ## Useful examples
 
 # Useful vscode extensions
+[DeepL](https://marketplace.visualstudio.com/items?itemName=soerenuhrbach.vscode-deepl)  
+[Sync Scroll](https://marketplace.visualstudio.com/items?itemName=dqisme.sync-scroll)  
+[Valve Keyvalues File Suppport](https://marketplace.visualstudio.com/items?itemName=GEEKiDoS.vdf)  
+[Go](https://marketplace.visualstudio.com/items?itemName=golang.Go)  
+[GitLens — Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
