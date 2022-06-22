@@ -11,4 +11,4 @@
 ## General instructions
 ## Useful examples
 
-# Useful extensions
+# Useful vscode extensions
